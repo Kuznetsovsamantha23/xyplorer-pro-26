@@ -62,3 +62,4 @@ Turn on the dual pane layout and learn three keyboard shortcuts before touching 
 Xyplorer Pro 26 is a commercial product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:48a839a864 -->
+
